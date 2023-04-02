@@ -1,0 +1,24 @@
+import ResumeItem from "./resumeitem";
+
+function ResumeSection({item, index}) {
+    console.log(`-------${index}-------`)
+    console.log(item);
+    return (
+        <div className="grid grid-cols-1 gap-y-4 py-8 first:pt-0 last:pb-0  md:grid-cols-4">
+            <div className="col-span-1 flex justify-center md:justify-start">
+                <div className="relative h-max">
+                    <h2 className="text-xl font-bold uppercase text-neutral-800">{Object.keys(item)}</h2>
+                    <span className="absolute inset-x-0 -bottom-1 border-b-2 border-orange-400" />
+                </div>
+            </div>
+            <div className="col-span-1 flex flex-col md:col-span-3">
+                {item[Object.keys(item)].map((school, i) => (
+                    <ResumeItem item={school} />
+                )
+                )}
+            </div>
+        </div>
+    )
+}
+
+export default ResumeSection;

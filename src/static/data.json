@@ -1,0 +1,80 @@
+{
+    "name": "Rylan Fabico",
+    "occupation": "Software Developer",
+    "resume": [
+        {
+            "education": [
+                {
+                    "title": "Bachelors in Computer Science",
+                    "location": "Toronto Metropolitan University (Formerly Ryerson)",
+                    "date": [
+                        "September 2018",
+                        "April 2022"
+                    ],
+                    "description": [
+                        "BSc (Hons). Computer Science specializing in Software Engineering",
+                        "Relevant Coursework: Data Structures & Algorithms, Software Engineering Principles, Database Applications, Web Applications, Introduction to Machine Learning and AI"
+                    ]
+                }
+            ]
+        },
+        {
+            "work": [
+                {
+                    "title": "Grocery Clerk",
+                    "location": "Metro",
+                    "date": [
+                        "March 2017",
+                        "August 2021"
+                    ],
+                    "description": [
+                        "Provide customer service to help customers obtain what they need, suggest alternatives and provide any information requested",
+                        "Provide instructions or assist co-workers of the same department with solutions regarding tasks or to prevent problems"
+                    ]
+                },
+                {
+                    "title": "Free Lancer",
+                    "location": "UHN OpioidAssessment Program",
+                    "date": [
+                        "October 2018",
+                        "June 2020"
+                    ],
+                    "description": [
+                        "Involved in tasks with the operation of their websites such as endpoints and database design",
+                        "Assisted in UI/UX design of the website to improve the flow and experience of the website",
+                        "Communicate and discuss with the client the requirements and tasks requested for the project"
+                    ]
+                }
+            ]
+        }
+    ],
+    "projects":[
+        {
+            "title": "MoniMail",
+            "description": "Monimail is a web application designed for businesses to send HTML emails within their company. Allowing company employees to stay up to date with information in their field or the company.",
+            "tools":["Python", "Javascript", "Redis", "Docker", "SQL", "Heroku"],
+            "image": "/monimail.png"
+        },
+        {
+            "title": "Pokebox",
+            "description": "A web application that allows users to store their pokemon information that they've caught on Pokemon GO for easier tracking and accessibility",
+            "tools": ["Python", "Javascript", "MongoDB"],
+            "image": "/pokebox.png"
+        },
+        {
+            "title": "Forest Fire Analysis",
+            "description": "An analysis using ML to determine the number of forest fires, their categories in the U.S for the following months",
+            "tools": ["Python"],
+            "image": "/forest.png"
+        },
+        {
+            "title": "DineIN",
+            "description": "A mobile application that displays nearby restaurants for users looking to eat close to where they are.",
+            "tools": ["Java"],
+            "image": "/dinein.jpg"
+        }
+    ],
+    "contact": [
+        "rylan.fabico@gmail.com"
+    ]
+}

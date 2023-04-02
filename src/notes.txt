@@ -1,0 +1,46 @@
+https://reactresume.com/#about
+https://github.com/tbakerx/react-resume-template
+https://www.freecodecamp.org/news/build-portfolio-website-react/
+
+https://amrin.onrender.com/#about
+https://dev.to/coderamrin/how-to-build-a-portfolio-website-with-react-tailwind-css-fni
+
+
+button
+                    <div className="flex w-full justify-center gap-x-4">
+                    <a className="flex gap-x-2 rounded-full border-2 bg-none py-2 px-4 text-sm 
+                    font-medium text-white ring-offset-gray-700/80 hover:bg-gray-700/80 
+                    focus:outline-none focus:ring-2 focus:ring-offset-2 sm:text-base border-sky-600"
+                    href="../static/Rylan Fabico Resume.pdf">
+                        Resume
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true" class="h-5 w-5 text-white sm:h-6 sm:w-6">
+                            <path d="M3 15v4c0 1.1.9 2 2 2h14a2 2 0 0 0 2-2v-4M17 9l-5 5-5-5M12 12.8V2.5"/>
+                        </svg>
+                    </a>
+                    </div>
+
+
+portfolio
+                                    <div className="relative">
+                    <img src={example} alt=''/>
+                    <div className="flex absolute left-0 right-0 top-0 bottom-0 mx-auto w-[100%] h-[100%] bg-blue-950 opacity-0 duration-500 justify-center flex-col hover:opacity-95">
+                        <p className="py-5 text-center font-bold px-2 text-white">
+                            MoniMail
+                        </p>
+                        <p className="py-5 text-center font-bold px-2 text-white">
+                            Monimail is a web application designed for businesses to send HTML emails within their company. Allowing company employees to stay up to date with information in their field or the company.
+                        </p>
+                        <div className="mx-auto">
+                            <a
+                                className="px-5 py-2 bg-blue-500 hover:bg-blue-600 mr-5 font-bold"
+                            >
+                                Live
+                            </a>
+                            <a
+                                className="px-5 py-2 bg-blue-700 hover:bg-blue-800 font-bold"
+                            >
+                                Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
