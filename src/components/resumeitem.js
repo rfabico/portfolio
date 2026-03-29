@@ -1,5 +1,5 @@
 function ResumeItem({item}) {
-    console.log(item);
+
     return (
         <div className="flex flex-col pb-8 text-center last:pb-0 md:text-left">
             <div className="flex flex-col pb-4">
@@ -11,7 +11,7 @@ function ResumeItem({item}) {
                 </div>
             </div>
             {item.description.map((desc, i) => (
-                <li>{desc}</li>
+                <li key={i} className="text-left mb-2 md:mb-0">{desc}</li>
             ))}
         </div>
     );

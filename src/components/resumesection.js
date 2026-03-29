@@ -1,8 +1,6 @@
 import ResumeItem from "./resumeitem";
 
 function ResumeSection({item, index}) {
-    console.log(`-------${index}-------`)
-    console.log(item);
     return (
         <div className="grid grid-cols-1 gap-y-4 py-8 first:pt-0 last:pb-0  md:grid-cols-4">
             <div className="col-span-1 flex justify-center md:justify-start">
@@ -13,7 +11,7 @@ function ResumeSection({item, index}) {
             </div>
             <div className="col-span-1 flex flex-col md:col-span-3">
                 {item[Object.keys(item)].map((school, i) => (
-                    <ResumeItem item={school} />
+                    <ResumeItem item={school} key={i}/>
                 )
                 )}
             </div>

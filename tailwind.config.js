@@ -10,12 +10,20 @@ module.exports = {
       lg: '1280px',
       xl: '1536px',
     },
+    darkMode:{
+      
+    },
     extend: {
       backgroundImage: {
         'hero': "url('/src/static/w3.png')",
         'example': "url('/src/static/bgexample.png')"
       },
+      gridRow: {
+        '-1': '-1',
+      }
     },
   },
-  plugins: [],
+  plugins: [
+    require('@tailwindcss/typography'),
+  ],
 }

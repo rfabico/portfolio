@@ -1,4 +1,5 @@
 {
+    "root": "/portfolio",
     "name": "Rylan Fabico",
     "occupation": "Software Developer",
     "resume": [
@@ -29,7 +30,8 @@
                     ],
                     "description": [
                         "Provide customer service to help customers obtain what they need, suggest alternatives and provide any information requested",
-                        "Provide instructions or assist co-workers of the same department with solutions regarding tasks or to prevent problems"
+                        "Provide instructions or assist co-workers of the same department with solutions regarding tasks or to prevent problems",
+                        "Stock and receive goods"
                     ]
                 },
                 {
@@ -42,7 +44,8 @@
                     "description": [
                         "Involved in tasks with the operation of their websites such as endpoints and database design",
                         "Assisted in UI/UX design of the website to improve the flow and experience of the website",
-                        "Communicate and discuss with the client the requirements and tasks requested for the project"
+                        "Communicate and discuss with the client the requirements and tasks requested for the project",
+                        "Aided in successfully launching the OpioidAssessment Program website where practitioners and learners were able to navigate through the website, register an account, and have their course progress saved."
                     ]
                 }
             ]
@@ -51,26 +54,26 @@
     "projects":[
         {
             "title": "MoniMail",
-            "description": "Monimail is a web application designed for businesses to send HTML emails within their company. Allowing company employees to stay up to date with information in their field or the company.",
+            "description": "Monimail is a web application designed for businesses to send HTML emails within their company. Allow company employees to stay up to date with information in their field or the company.",
             "tools":["Python", "Javascript", "Redis", "Docker", "SQL", "Heroku"],
             "image": "/monimail.png"
         },
         {
             "title": "Pokebox",
-            "description": "A web application that allows users to store their pokemon information that they've caught on Pokemon GO for easier tracking and accessibility",
+            "description": "A web application that allows users to store their pokemon information that they've caught on Pokemon GO. Keep track of your favourite Pokemon caught, create teams and build your collection.",
             "tools": ["Python", "Javascript", "MongoDB"],
             "image": "/pokebox.png"
         },
         {
             "title": "Forest Fire Analysis",
-            "description": "An analysis using ML to determine the number of forest fires, their categories in the U.S for the following months",
+            "description": "An analysis using ML to determine the number of forest fires, their categories in the U.S for the following months. This model will help predict the number of forest fires in the upcoming month to help build awareness and prepare for these fires.",
             "tools": ["Python"],
             "image": "/forest.png"
         },
         {
             "title": "DineIN",
-            "description": "A mobile application that displays nearby restaurants for users looking to eat close to where they are.",
-            "tools": ["Java"],
+            "description": "A mobile application that displays nearby restaurants for users looking to eat close to where they are. Find food near you with just one tap.",
+            "tools": ["Java", "Google Map API"],
             "image": "/dinein.jpg"
         }
     ],
